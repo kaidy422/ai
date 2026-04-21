@@ -1,0 +1,31 @@
+# Obsidian 工作空间文件（避免个人窗口配置冲突）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.黑曜石/workspace.json
+.黑曜石/workspace-mobile.json
+
+# Obsidian 插件数据（可选，根据需要调整）
+# .obsidian/plugins/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# 备份文件
+*.bak
+*.backup
+*~
+
+# LaTeX 辅助文件（如果使用数学公式）
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
